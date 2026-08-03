@@ -196,6 +196,25 @@
   background: #fff;
 }
 
+.home-page section#section-header .home-actions .home-video {
+  gap: 10px;
+}
+
+/* the sitewide a.video overlay icon does not fit a button, use an inline marker */
+.home-page section#section-header .home-actions .home-video::after {
+  content: none;
+}
+
+.home-page section#section-header .home-actions .home-video::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 0;
+  height: 0;
+  border-style: solid;
+  border-width: 6px 0 6px 10px;
+  border-color: transparent transparent transparent var(--home-blue);
+}
+
 .home-page .home-proof {
   max-width: 610px;
   margin: 0;
