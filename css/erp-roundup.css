@@ -1,0 +1,35 @@
+/* Used only by the localized ERP comparison guides. */
+.erp-roundup,
+.erp-roundup-heading {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.erp-roundup-heading { margin-bottom: 42px; }
+.erp-roundup .erp-cost-panel { margin-inline: auto; }
+.erp-roundup .erp-cost-panel + .erp-cost-panel { margin-top: 36px; }
+.erp-roundup .erp-cost-row span { font-size: 12px; line-height: 1.55; }
+
+/* Text badges can be longer in translation than the original English labels. */
+.erp-float-card .erp-float-icon {
+  flex: 0 0 auto;
+  min-width: 34px;
+  padding-inline: 5px;
+}
+.erp-value-icon {
+  width: max-content;
+  min-width: 46px;
+  padding-inline: 8px;
+}
+.erp-flow-node > span {
+  flex: 0 0 auto;
+  min-width: 29px;
+  padding-inline: 3px;
+}
+
+/* On phones the description is the main content, not an optional column. */
+@media (max-width: 520px) {
+  .erp-roundup .erp-cost-row { grid-template-columns: 1fr; gap: 7px; }
+  .erp-roundup .erp-cost-row span { display: block; }
+  .erp-roundup .erp-cost-row em { justify-self: start; min-width: 0; }
+}
