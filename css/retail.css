@@ -499,7 +499,7 @@
   color: #69dbfb !important;
 }
 
-.retail-connected-copy h2 {
+.retail-page main .retail-connected-copy h2 {
   margin-bottom: 20px;
   color: #fff;
 }
@@ -727,7 +727,7 @@
   position: relative;
   padding: 70px 0;
   overflow: hidden;
-  background: linear-gradient(120deg, #0062bd, #087ebd 58%, #0da6cf);
+  background: linear-gradient(120deg, #0062bd, #0874ad 58%, #087590);
 }
 
 .retail-final-cta::after {
@@ -749,15 +749,19 @@
   justify-content: space-between;
 }
 
-.retail-cta-copy h2 {
+.retail-page main .retail-cta-copy h2 {
   margin-bottom: 12px;
   color: #fff;
   font-size: 39px;
 }
 
-.retail-cta-copy p {
+.retail-page main .retail-cta-copy p {
   margin-bottom: 0;
-  color: #d5edf7;
+  color: #effaff;
+}
+
+.retail-cta-copy .retail-kicker-light {
+  color: #e2f8ff !important;
 }
 
 .retail-final-cta .retail-actions {
@@ -767,8 +771,12 @@
 
 .retail-final-cta .btn {
   background: #fff;
-  color: var(--retail-blue) !important;
+  color: var(--retail-deep) !important;
   box-shadow: 0 12px 28px rgba(0, 45, 81, .2);
+}
+
+.retail-final-cta .btn-empty:hover {
+  color: var(--retail-deep) !important;
 }
 
 @media (max-width: 1109px) {
@@ -932,7 +940,7 @@
     height: 140px;
   }
 
-  .retail-cta-copy h2 {
+  .retail-page main .retail-cta-copy h2 {
     font-size: 31px;
   }
 }
